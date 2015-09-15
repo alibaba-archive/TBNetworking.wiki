@@ -1,6 +1,6 @@
-This is a guide to help developers get up to speed with AFNetworking. It is geared primarily towards anyone who is new to Mac or iOS development, or has not worked extensively with 3rd-party libraries before.
+This is a guide to help developers get up to speed with TBNetworking. It is geared primarily towards anyone who is new to Mac or iOS development, or has not worked extensively with 3rd-party libraries before.
 
-These step-by-step instructions are written for Xcode 5, using the iOS 7 SDK. If you are using a previous version of Xcode, you may want to update before starting.
+These step-by-step instructions are written for Xcode 6, using the iOS 8 SDK. If you are using a previous version of Xcode, you may want to update before starting.
 
 ## Step 1: Download CocoaPods
 
@@ -27,7 +27,7 @@ Copy and paste the following lines into the TextEdit window:
     
     source 'https://github.com/CocoaPods/Specs.git'
     platform :ios, '7.0'
-    pod 'AFNetworking', '~> 2.5'
+    pod 'TBNetworking'
 
 > You shouldn’t use TextEdit to edit the pod file because TextEdit likes to replace standard quotes with more graphically appealing quotes. This can cause CocoaPods to get confused and display errors, so it’s best to just use Xcode or another programming text editor.
 
@@ -47,4 +47,4 @@ At this point, everything's in place for you to start using AFNetworking. Just `
 
 ## Next Steps
 
-You can find even more articles like this one [on the wiki](https://github.com/AFNetworking/AFNetworking/wiki). You'll also want to keep a [link to the documentation](http://cocoadocs.org/docsets/AFNetworking/) handy while you're working on your app.
+You can find even more articles like this one [on the wiki](https://github.com/AFNetworking/AFNetworking/wiki). 
